@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarathiShaadi.com</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fceff3;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #800000;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background-color: #b30000;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1520975922203-3192193a8e6c');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+      text-shadow: 2px 2px 4px #000;
+    }
+    .container {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .form-box {
+      background: white;
+      padding: 30px;
+      margin: 0 auto;
+      max-width: 400px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    button {
+      background-color: #800000;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    footer {
+      background-color: #800000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MarathiShaadi.com</h1>
+    <p>Find your perfect Marathi life partner</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Search</a>
+    <a href="#">Matches</a>
+    <a href="#">Login</a>
+    <a href="#">Register</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Join Thousands of Happy Marathi Couples
+  </div>
+
+  <div class="container">
+    <h2>Register for Free</h2>
+    <div class="form-box">
+      <form action="#">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <select required>
+          <option value="">Select Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+        <input type="date" placeholder="Date of Birth" required>
+        <input type="text" placeholder="City" required>
+        <select required>
+          <option value="">Select Religion</option>
+          <option value="hindu">Hindu</option>
+          <option value="buddhist">Buddhist</option>
+          <option value="other">Other</option>
+        </select>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 MarathiShaadi.com | All Rights Reserved
+  </footer>
+
+</body>
+</html>
